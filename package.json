@@ -10,8 +10,8 @@
     "@testing-library/user-event": "^13.5.0",
     "axios": "^1.6.7",
     "formik": "^2.4.5",
-    "react": "^18.0.2",         
-    "react-dom": "^18.0.2",     
+    "react": "^18.0.2",
+    "react-dom": "^18.0.2",
     "react-notifications": "^1.7.4",
     "react-router": "^6.22.0",
     "react-router-dom": "^6.22.0",
@@ -19,8 +19,8 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
